@@ -1,0 +1,16 @@
+data/*.db
+data/*.db-*
+data/config.json
+data/org.json
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.xlsx
+*.xls
+*.csv
