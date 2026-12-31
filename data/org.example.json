@@ -1,0 +1,8 @@
+{
+  "depts": [
+    {"deptId": "1", "deptName": "财务部"}
+  ],
+  "users": [
+    {"userId": "u001", "name": "张三", "deptId": "1"}
+  ]
+}
